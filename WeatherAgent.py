@@ -70,6 +70,9 @@ def run_agent(user_prompt: str):
             args = json.loads(tool_call.function.arguments)
             
             print(f"[Agent is calling {func_name} with {args}]")
+            # The f stands for f-string (formatted string literal) in Python. 
+            # It tells Python to replace {func_name} and {args} with their 
+            # actual variable values.
             
             # Run the actual Python function
             result = available_tools[func_name](**args)
