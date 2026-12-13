@@ -75,7 +75,7 @@ def run_agent(user_prompt: str):
             # actual variable values.
             
             # Output: [Agent is calling get_weather with {'city': 'Dehradun'}]
-            
+
             # Run the actual Python function
             result = available_tools[func_name](**args)
 
