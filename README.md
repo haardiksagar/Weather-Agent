@@ -13,6 +13,46 @@ A small learning repository exploring how AI tool-calling agents work in Pythonâ
 | `LangChainWeatherAgent.py` | Multi-turn weather agent built with LangChain `create_agent`, `@tool`, `InMemorySaver`, and Gemini (`gemini-2.5-flash-lite`). |
 | `LangChainWeatherAgentV2.py` | Explicit LangGraph `StateGraph` implementation with `brain` and `ToolNode` nodes, `tools_condition` routing, and `InMemorySaver` memory. |
 
+## Quick Start (Run via Shell)
+
+1. **Clone the repository and enter the project folder:**
+   ```bash
+   git clone https://github.com/haardiksagar/Weather-Agent.git
+   cd "Weather-Agent"
+   ```
+
+2. **Create and activate a virtual environment:**
+   - **Windows (PowerShell):**
+     ```powershell
+     python -m venv .venv
+     .\.venv\Scripts\Activate.ps1
+     ```
+   - **macOS / Linux (Bash/Zsh):**
+     ```bash
+     python3 -m venv .venv
+     source .venv/bin/activate
+     ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install openai requests beautifulsoup4 tiktoken langchain langchain-google-genai langgraph python-dotenv
+   ```
+
+4. **Add your API key to `.env` (or export it in your shell):**
+   Create a `.env` file in the project root (already ignored by `.gitignore`) and add the key for the script you want to run:
+   ```env
+   GROQ_API_KEY=your_groq_api_key
+   GOOGLE_API_KEY=your_gemini_api_key
+   ```
+   Or set it directly in your terminal session:
+   - **PowerShell:** `$env:GROQ_API_KEY="your_groq_api_key"`
+   - **macOS / Linux:** `export GROQ_API_KEY="your_groq_api_key"`
+
+5. **Run a script from the shell:**
+   ```bash
+   python WeatherAgentV3.py
+   ```
+
 ## Prerequisites
 
 - Python 3.10+
