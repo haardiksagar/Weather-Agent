@@ -53,6 +53,14 @@ A small learning repository exploring how AI tool-calling agents work in Pythonâ
    python WeatherAgentV3.py
    ```
 
+### Run `WeatherAgentV3.py` Separately (Windows PowerShell)
+
+If you want to run `WeatherAgentV3.py` directly using the `.venv` Python executable without activating the virtual environment first:
+
+```powershell
+.\.venv\Scripts\python.exe WeatherAgentV3.py
+```
+
 ## Prerequisites
 
 - Python 3.10+
